@@ -5,4 +5,8 @@
 
 3、字体网：[字体网](https://v.ziti163.com/)
 
-   
+4、bootstrap图标：[https://v3.bootcss.com/components/](https://v3.bootcss.com/components/)
+
+5、色彩搭配：[http://www.peise.net/2017/0127/5726.html](http://www.peise.net/2017/0127/5726.html)
+
+6、react-bootstrap:[http://react-bootstrap.cn](http://react-bootstrap.cn)
