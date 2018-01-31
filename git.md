@@ -8,6 +8,7 @@
 8. [远程同步](#远程同步)
 9. [撤销](#撤销)
 10. [其他](#其他)
+
 <a name="git原理"></a>
 ![git原理图](http://www.ruanyifeng.com/blogimg/asset/2015/bg2015120901.png)
 
