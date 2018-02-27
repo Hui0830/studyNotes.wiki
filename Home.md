@@ -12,3 +12,5 @@
 6、react-bootstrap:[http://react-bootstrap.cn](http://react-bootstrap.cn)
 
 7、README教程：[教程实例](http://www.coderli.com/write-readme-for-your-project/)
+
+8、问题咨询社区：[SegmentFault](https://segmentfault.com/)
